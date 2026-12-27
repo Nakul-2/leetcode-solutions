@@ -1,16 +1,14 @@
 class Solution {
     public String trafficSignal(int timer) {
-        String g = "Green";
-        String o = "Orange";
-        String r = "Red";
+        
         if(timer == 0){
-            return g;
+            return "Green";
         }else if(timer == 30){
-            return o;
+            return "Orange";
         }else if(timer > 30 && timer <= 90){
-            return r;
+            return "Red";
         }
 
-        return new String("Invalid");
+        return "Invalid";
     }
 }
